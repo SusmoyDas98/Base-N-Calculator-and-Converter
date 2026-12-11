@@ -2,7 +2,7 @@
     /* Colors */
     --background-color: #0D2038;
     --header-footer-color: #1E3A5F;
-    --card-color: #F8FAFC;
+    --card-color: #F5F5F5;
     --white-color: #FFFFFF;
     --white-border: #ffffffae;
 
@@ -104,8 +104,8 @@ a{
     max-width: 100%;
     min-width: 0;
     padding: 1.5rem;
-    /* background-color: var(--card-color); */
-    background-color: rgb(235, 232, 232);;
+    background-color: var(--card-color);
+    /* background-color: rgb(235, 232, 232);; */
     box-shadow: 7px 8px 0px #000000,
                 7px 8px 0px 3px #ffffff;
 }
